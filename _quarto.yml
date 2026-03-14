@@ -3,7 +3,7 @@ project:
   output-dir: _site
 
 website:
-  title: "Aquí pon el título de tu curso"
+  title: "Este fue el curso que yo copie"
   navbar:
     left:
       - text: "Inicio"
